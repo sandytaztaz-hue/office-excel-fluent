@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I put 'fluent in Excel' on my CV, and now the whole office thinks I can fix the printer, the Wi-Fi, and their marriages.";
+  "I wrote 'fluent in Excel' on my CV, and now the whole office expects me to fix the printer, the Wi-Fi, and their marriages.";
 
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`line must be 1-200 characters, got ${LINE.length}`);

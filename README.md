@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/sandytaztaz-hue/office-excel-fluent/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 [![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/sandytaztaz-hue/office-excel-fluent/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-A one-sentence office joke: putting "fluent in Excel" on a CV, and now the whole office thinks you can fix the printer, the Wi-Fi, and their marriages. The program writes that single sentence to entry.txt.
+A one-sentence office joke: writing "fluent in Excel" on a CV, and now the whole office expects you to fix the printer, the Wi-Fi, and their marriages. The program writes that single sentence to entry.txt.
 
 ## Run it
 
